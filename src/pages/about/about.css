@@ -1,0 +1,112 @@
+
+/* JUJUTSU KAISEN PAGE */
+
+.jujutsu-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px 30px 40px;
+  background: #ffffff;
+  color: #111111;
+  font-family: Arial, sans-serif;
+}
+
+/* TITLE */
+
+.jujutsu-title {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  margin: 15px 0 30px;
+  color: #111111;
+}
+
+/* CHARACTER GRID */
+
+.jujutsu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+  width: 100%;
+}
+
+/* CHARACTER CARD */
+
+.jujutsu-card {
+  background: #f1f1f1;
+  border-radius: 10px;
+  text-align: center;
+  padding: 10px;
+  overflow: hidden;
+}
+
+/* CHARACTER IMAGE */
+
+.jujutsu-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.jujutsu-card img:hover {
+  transform: scale(1.05);
+}
+
+/* CHARACTER NAME */
+
+.jujutsu-card h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #222222;
+  margin: 12px 0 8px;
+}
+
+/* ERROR MESSAGE */
+
+.jujutsu-error {
+  text-align: center;
+  color: #b00020;
+  margin: 20px;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+  .jujutsu-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+  .jujutsu-page {
+    padding: 15px;
+  }
+
+  .jujutsu-title {
+    font-size: 32px;
+  }
+
+  .jujutsu-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .jujutsu-card img {
+    height: 220px;
+  }
+
+  .jujutsu-card h2 {
+    font-size: 18px;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+  .jujutsu-grid {
+    grid-template-columns: 1fr;
+  }
+}
